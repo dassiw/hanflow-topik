@@ -295,6 +295,11 @@ export function SettingsTab() {
             Privacy Policy
           </button>
         </div>
+
+        <p className="text-[11px] text-slate-400 leading-relaxed pt-1 border-t border-slate-100">
+          Independent Study Tool: HanFlow TOPIK is not affiliated with, endorsed by, or
+          sponsored by NIIED (국립국제교육원) or the official TOPIK organization.
+        </p>
       </div>
 
       {showGuideModal && (

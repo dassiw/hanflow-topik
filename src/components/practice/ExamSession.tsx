@@ -407,7 +407,7 @@ export function ExamSession({ exam, onExit, onComplete }: ExamSessionProps) {
       </div>
 
       {/* Bottom Sticky Action Bar */}
-      <div className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] bg-white/95 backdrop-blur-md border-t border-[#EAEDF3] px-4 py-3 flex items-center justify-between gap-2 z-30">
+      <div className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] bg-white/95 backdrop-blur-md border-t border-[#EAEDF3] px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] flex items-center justify-between gap-2 z-30">
         <button
           type="button"
           disabled={currentIndex === 0}

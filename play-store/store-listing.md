@@ -1,7 +1,7 @@
 # Google Play Store Listing — HanFlow TOPIK
 
 ## App Identity
-- **App Name**: HanFlow TOPIK
+- **App Name**: HanFlow TOPIK (13 / 30 characters)
 - **Package ID**: `com.hanflow.topik`
 - **Default Language**: English (United States)
 - **Category**: Education
@@ -10,34 +10,38 @@
 
 ---
 
-## Short Description (78 / 80 characters)
-Master Korean & TOPIK with 20 past papers, 8,700+ Anki flashcards & study guides.
+## Short Description (79 / 80 characters)
+Practice Korean & TOPIK: 20 mock exams, 8,700+ SRS flashcards & grammar guides.
 
 ---
 
 ## Full Description
-Prepare smarter for the Test of Proficiency in Korean (TOPIK I & TOPIK II) with **HanFlow TOPIK** — a fast, 100% offline-ready study companion combining real past exam papers, spaced-repetition flashcards, and structured grammar guides in one clean interface.
+Prepare smarter for Korean proficiency tests (TOPIK I & TOPIK II) with **HanFlow TOPIK** — a fast, 100% offline Korean study companion combining timed mock exams, spaced-repetition flashcards, and structured grammar guides in one clean interface.
 
 ### Key Features
 
-**1. Official TOPIK Past Exam Simulator**
-- Practice 20 complete TOPIK I & II Reading and Listening papers, including official 35th, 36th, 37th, 41st, 52nd, and 60th TOPIK past papers (520+ questions).
-- Live countdown timer with pause/resume, question navigator grid, bookmarking, and Korean Text-to-Speech listening audio with toggleable transcripts.
-- Instant right/wrong feedback plus a 4-tab Question Breakdown (**Translation**, **Words**, **Grammar**, **Explanation**) with one-tap word saving.
-- Detailed Exam Summary screen with score donut, Correct/Wrong/Skipped breakdown, and a **Time Spent per Question** bar chart.
+**1. TOPIK Mock Exam Simulator**
+- Practice 20 complete TOPIK I & II Reading and Listening test sets (529 questions total).
+- Live countdown timer with pause/resume, question navigator grid, bookmarking, and Korean Text-to-Speech listening playback with toggleable scripts.
+- Instant right/wrong feedback plus a 4-tab Question Breakdown (**Translation**, **Words**, **Grammar**, **Explanation**) with one-tap saving to your study deck.
+- Detailed Exam Summary screen with score ring, Correct/Wrong/Skipped counts, and a **Time Spent per Question** bar chart.
 
 **2. Spaced-Repetition Flashcards (8,700+ Cards)**
-- Pre-loaded with curated TOPIK I & II decks plus imported Anki study decks: **TOPIK 6000 Vocabulary** (Essential, Intermediate, Advanced), **TTMIK First 500**, **Evita Korean Grammar Sentences**, **Evita Korean Hanja**, and **HanFlow Drama Immersion**.
+- Study structured vocabulary tiers (Essential, Intermediate, Advanced), beginner 500-word drills, Korean grammar sentences, and Sino-Korean Hanja roots.
 - SM-2 spaced-repetition grading (**Again**, **Hard**, **Good**, **Easy**) with **Undo**, customizable daily new/review limits, and **Native Mode** (hides romanization).
-- Import your own CSV/TSV decks and track retention on the Stats dashboard (**New**, **Learning**, **Review**, **Mastered**, and 7-day activity chart).
+- Import your own CSV/TSV flashcard decks and monitor retention on the Stats dashboard (**New**, **Learning**, **Review**, **Mastered**, and 7-day activity chart).
 
 **3. Curriculum Library, Grammar Guides & Quizzes**
-- Search 5,477+ TOPIK 6000 words and curated vocabulary lists tagged by part of speech, difficulty, and Hanja roots.
-- Dedicated Grammar & Writing guides (such as `-(으)ㄴ 채(로)` and **Ordering Expressions** like `먼저` and `우선`) with formulas, usage rules, and numbered examples.
+- Search 5,477+ Korean vocabulary entries tagged by part of speech, difficulty, and Hanja roots.
+- Dedicated Grammar & Writing Connector guides (such as `-(으)ㄴ 채(로)` and **Ordering Expressions** like `먼저` and `우선`) with formulas, usage rules, and numbered Korean-to-English examples.
 - Interactive multiple-choice vocabulary quizzes with live score tallies and missed-word retry.
 
 **4. Private & 100% Offline**
-- No account required, zero ads, zero tracking. All study history stays safely on your device with JSON backup export/import.
+- No account required, zero ads, zero tracking. All study history stays locally on your device with JSON backup export/import.
+
+---
+
+**Disclaimer:** HanFlow TOPIK is an independent educational study app and is not affiliated with, endorsed by, or sponsored by NIIED (National Institute for International Education) or the official TOPIK organization.
 
 ---
 
@@ -50,4 +54,4 @@ Prepare smarter for the Test of Proficiency in Korean (TOPIK I & TOPIK II) with 
 ---
 
 ## Release Notes (v1.0.0)
-Initial Google Play release of HanFlow TOPIK featuring 20 TOPIK I & II practice papers, 8,700+ spaced-repetition flashcards, 5,477-word vocabulary browser, 27 grammar guides, writing connectors, and interactive quizzes.
+Initial Google Play release of HanFlow TOPIK featuring 20 TOPIK I & II mock exams, 8,700+ spaced-repetition flashcards, a 5,477-word vocabulary browser, 27 grammar guides, writing connectors, and interactive quizzes.

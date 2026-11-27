@@ -49,7 +49,7 @@ interface TopBarProps {
 export function TopBar({ left, center, right, className = '' }: TopBarProps) {
   return (
     <header
-      className={`sticky top-0 z-30 bg-[#F5F6FA]/90 backdrop-blur-md px-4 pt-3.5 pb-2.5 flex items-center justify-between gap-2 ${className}`}
+      className={`sticky top-0 z-30 bg-[#F5F6FA]/90 backdrop-blur-md px-4 pt-[calc(0.875rem+env(safe-area-inset-top))] pb-2.5 flex items-center justify-between gap-2 ${className}`}
     >
       <div className="flex items-center gap-2 min-w-0">{left}</div>
       {center && <div className="flex items-center justify-center min-w-0">{center}</div>}

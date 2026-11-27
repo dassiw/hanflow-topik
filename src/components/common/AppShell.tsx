@@ -25,14 +25,18 @@ export function AppShell({
   return (
     <div className="min-h-dvh w-full flex justify-center bg-[#E7EBF3] sm:py-4">
       <div className="w-full max-w-[430px] min-h-dvh sm:min-h-[calc(100dvh-2rem)] bg-[#F5F6FA] relative flex flex-col sm:rounded-[36px] sm:shadow-[0_20px_60px_rgba(15,23,42,0.12)] sm:border sm:border-white/80 overflow-x-clip">
-        <main className={`flex-1 flex flex-col ${hideBottomBar ? '' : 'pb-28'}`}>
+        <main
+          className={`flex-1 flex flex-col pt-[env(safe-area-inset-top)] ${
+            hideBottomBar ? 'pb-[env(safe-area-inset-bottom)]' : 'pb-[calc(7rem+env(safe-area-inset-bottom))]'
+          }`}
+        >
           {children}
         </main>
 
         {!hideBottomBar && (
           <nav
             aria-label="Primary navigation"
-            className="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-[398px]"
+            className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-[398px]"
           >
             <div className="bg-white/95 backdrop-blur-md border border-[#EAEDF3] rounded-full p-1.5 shadow-[0_10px_30px_rgba(15,23,42,0.10)] grid grid-cols-4 gap-1">
               {NAV_ITEMS.map(({ id, label, Icon }) => {
