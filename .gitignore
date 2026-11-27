@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+*.keystore
+*.jks
+android/keystore.properties
+android/app/build
+android/.gradle
+android/build
+.gradle
+play-store/screenshots

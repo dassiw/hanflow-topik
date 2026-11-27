@@ -1,0 +1,30 @@
+{
+  "id": "com.hanflow.topik",
+  "name": "HanFlow TOPIK — Korean & Exam Prep",
+  "short_name": "HanFlow TOPIK",
+  "description": "Comprehensive Korean language and TOPIK preparation app with official past papers, 8,700+ spaced-repetition flashcards, grammar guides, and vocabulary quizzes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F6FA",
+  "theme_color": "#F5F6FA",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

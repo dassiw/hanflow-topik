@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #F5F6FA;
+  --surface-card: #FFFFFF;
+  --border-subtle: #EAEDF3;
+  --accent-blue: #2563EB;
+  --accent-blue-active: #1D4ED8;
+  --accent-blue-soft: #EFF6FF;
+  --mint-bg: #ECFDF5;
+  --mint-border: #6EE7B7;
+  --mint-text: #059669;
+  --coral-bg: #FEF2F2;
+  --coral-border: #FCA5A5;
+  --coral-text: #DC2626;
+  --amber-bg: #FFFBEB;
+  --amber-border: #FCD34D;
+  --amber-text: #D97706;
+  --purple-bg: #F5F3FF;
+  --purple-border: #C4B5FD;
+  --purple-text: #7C3AED;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-kr {
+  font-family: 'Noto Sans KR', 'Inter', sans-serif;
+}
+
+/* Hide scrollbars for horizontal pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 3D Flashcard flip utilities */
+.perspective {
+  perspective: 1200px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Smooth bottom-sheet entrance */
+@keyframes sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sheet-up {
+  animation: sheet-up 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.18s ease-out forwards;
+}
